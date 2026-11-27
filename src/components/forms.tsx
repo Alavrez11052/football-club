@@ -12,7 +12,7 @@ export function ApplicationForm({ type }: { type: "PLAYER" | "COACH" }) {
       <div className="card border-green-200 bg-green-50 text-center">
         <h3 className="font-display text-xl font-bold text-green-900">Application received</h3>
         <p className="mt-2 text-sm text-green-800">
-          Thank you — your {type === "PLAYER" ? "player" : "coaching"} application has been stored for review by the club&apos;s
+          Thank you. Your {type === "PLAYER" ? "player" : "coaching"} application has been stored for review by the club&apos;s
           ownership team. Applying does not register you with the club; if your application is approved, the club will add you and be in touch.
         </p>
       </div>
@@ -70,7 +70,7 @@ export function ApplicationForm({ type }: { type: "PLAYER" | "COACH" }) {
       </div>
       {type === "PLAYER" ? (
         <fieldset className="rounded-lg border border-amber-200 bg-amber-50 p-4">
-          <legend className="px-1 text-sm font-bold text-amber-900">Applicants under 18 — safeguarding</legend>
+          <legend className="px-1 text-sm font-bold text-amber-900">Applicants under 18: safeguarding</legend>
           <p className="text-sm text-amber-800">
             If the applicant is under 18, a parent or guardian must provide their details and consent below. Applications from
             under-18s cannot be accepted without this.
@@ -103,7 +103,7 @@ export function InquiryForm({ type }: { type: "GENERAL" | "SPONSORSHIP" }) {
     return (
       <div className="card border-green-200 bg-green-50 text-center">
         <h3 className="font-display text-xl font-bold text-green-900">Message sent</h3>
-        <p className="mt-2 text-sm text-green-800">Thank you — your message has been passed to the club&apos;s ownership team.</p>
+        <p className="mt-2 text-sm text-green-800">Thank you. Your message has been passed to the club&apos;s ownership team.</p>
       </div>
     );
   }
