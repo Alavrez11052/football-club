@@ -39,7 +39,7 @@ export default async function SquadPage() {
             title="We are recruiting our first squad"
             action={<Link href="/apply" className="btn-primary">Apply to play</Link>}
           >
-            The club is newly founded and player recruitment is now open. No players are registered yet — the first names to join
+            The club is newly founded and player recruitment is now open. No players are registered yet. The first names to join
             will be the founding squad of this club, and they will appear here as soon as they are registered.
           </EmptyState>
         ) : (
