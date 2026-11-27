@@ -23,13 +23,13 @@ export default async function AboutPage() {
 
   return (
     <PublicShell club={club}>
-      <PageHero title="About the club" sub={club.location ? `Based in ${club.location}${founded ? ` · Founded ${founded}` : ""}` : undefined} />
+      <PageHero title="About the club" sub={founded ? `Founded ${founded}` : undefined} />
       <div className="mx-auto max-w-4xl space-y-10 px-4 py-12">
         {club.description ? (
           <p className="text-lg leading-relaxed text-gray-800">{club.description}</p>
         ) : (
           <p className="text-lg leading-relaxed text-gray-800">
-            We are a newly founded, independent football club. This page will tell our story as the club grows — everything here is
+            We are a newly founded, independent football club. This page will tell our story as the club grows. Everything here is
             written by the club&apos;s ownership, and nothing is added before it is true.
           </p>
         )}
