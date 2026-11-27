@@ -11,6 +11,8 @@ const FONT_STACKS: Record<string, string> = {
   Georgia: "Georgia, serif",
 };
 
+export const runtime = "edge";
+
 export async function generateMetadata(): Promise<Metadata> {
   const club = await getClub().catch(() => null);
   return { title: club?.name ? club.name : "Football Club", description: club?.description || "Official website" };
