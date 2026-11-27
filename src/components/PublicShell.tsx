@@ -25,7 +25,7 @@ export default function PublicShell({ club, children }: { club: Club; children: 
             <span className="leading-tight">
               <span className="block font-display text-lg font-extrabold tracking-tight text-ink">{name}</span>
               <span className="block text-xs font-medium uppercase tracking-widest text-ink/50">
-                {club.location || "Football Club"}{founded ? ` · Est. ${founded}` : ""}
+                {"Football Club"}{founded ? ` · Est. ${founded}` : ""}
               </span>
             </span>
           </Link>
@@ -74,11 +74,9 @@ export default function PublicShell({ club, children }: { club: Club; children: 
           <div>
             <h4 className="font-display font-bold">Contact</h4>
             <ul className="mt-3 space-y-2 text-sm text-cream/75">
-              {club.location ? <li>{club.location}</li> : null}
-              {club.address ? <li>{club.address}</li> : null}
               {club.contactEmail ? <li><a className="hover:text-cream" href={`mailto:${club.contactEmail}`}>{club.contactEmail}</a></li> : null}
               {club.contactPhone ? <li>{club.contactPhone}</li> : null}
-              {!club.location && !club.contactEmail ? <li>Contact details will be published soon.</li> : null}
+              {!club.contactEmail ? <li>Contact details will be published soon.</li> : null}
             </ul>
           </div>
         </div>
