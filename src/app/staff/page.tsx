@@ -18,7 +18,7 @@ export default async function StaffPage() {
             title="Coaching positions are open"
             action={<Link href="/apply" className="btn-primary">Apply to coach</Link>}
           >
-            The club has not appointed its coaching staff yet — that is deliberate. We are recruiting the coaches who will build
+            The club has not appointed its coaching staff yet, and that is deliberate. We are recruiting the coaches who will build
             this team from its very first training session. If that could be you, apply today.
           </EmptyState>
         ) : (
