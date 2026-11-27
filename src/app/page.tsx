@@ -33,11 +33,11 @@ export default async function HomePage() {
           <div className="flex justify-center"><Crest club={club} size={110} /></div>
           <h1 className="mt-6 font-display text-5xl font-extrabold tracking-tight md:text-6xl">{name}</h1>
           <p className="mt-2 text-sm font-semibold uppercase tracking-[0.3em] text-cream/80">
-            {founded ? `Founded ${founded}` : "A newly founded football club"}{club.location ? ` · ${club.location}` : ""}
+            {founded ? `Founded ${founded}` : "A newly founded football club"}
           </p>
           <p className="mx-auto mt-5 max-w-2xl text-lg text-cream/85">
             {club.welcomeMessage || club.description ||
-              "Welcome to the official home of our club. We are a newly founded football club building something from the ground up — and recruitment is now open."}
+              "Welcome to the official home of our club. We are a newly founded football club building something from the ground up, and recruitment is now open."}
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link href="/apply" className="btn-accent">Apply to play</Link>
@@ -90,7 +90,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* Squad preview — only once players exist */}
+      {/* Squad preview: only once players exist */}
       {players.length > 0 && (
         <section className="mx-auto max-w-6xl px-4 py-10">
           <div className="mb-5 flex items-end justify-between">
@@ -116,7 +116,7 @@ export default async function HomePage() {
         </section>
       )}
 
-      {/* Fixtures & results — only once fixtures exist */}
+      {/* Fixtures & results: only once fixtures exist */}
       {(upcoming.length > 0 || results.length > 0) && (
         <section className="mx-auto grid max-w-6xl gap-8 px-4 py-10 lg:grid-cols-2">
           {upcoming.length > 0 && (
@@ -138,7 +138,7 @@ export default async function HomePage() {
         </section>
       )}
 
-      {/* News — only once something is published */}
+      {/* News: only once something is published */}
       {news.length > 0 && (
         <section className="mx-auto max-w-6xl px-4 py-10">
           <div className="mb-5 flex items-end justify-between">
@@ -151,7 +151,7 @@ export default async function HomePage() {
         </section>
       )}
 
-      {/* Sponsors — hidden until enabled AND sponsors exist */}
+      {/* Sponsors: hidden until enabled AND sponsors exist */}
       {club.showSponsors && sponsors.length > 0 && (
         <section className="mx-auto max-w-6xl px-4 py-10">
           <h2 className="mb-5 text-center font-display text-2xl font-bold">Our sponsors</h2>
